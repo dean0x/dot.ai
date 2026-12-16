@@ -46,7 +46,7 @@
     "@types/ora": "^3.1.0",
     "@typescript-eslint/eslint-plugin": "^6.19.0",
     "@typescript-eslint/parser": "^6.19.0",
-    "@vitest/coverage-v8": "^3.2.4",
+    "@vitest/coverage-v8": "^5.1.0",
     "eslint": "^8.56.0",
     "typescript": "^5.3.3",
     "vitest": "^3.2.4"
